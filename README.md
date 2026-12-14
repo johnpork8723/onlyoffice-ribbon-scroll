@@ -52,8 +52,6 @@ In the installed app's folder for each editor, it:
 
 `remove` takes those lines out again and deletes the files, leaving the pages as they were. The script itself downloads nothing. Please read it before running it, as you should with any script that uses `sudo`.
 
-It is independent of the mini toolbar add-on (a separate project): you can install either one, or both.
-
 ## Limits
 
 - With the ribbon collapsed, wheel switching does nothing until a tab panel is open
